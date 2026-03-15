@@ -3,27 +3,27 @@
 # =============================================================================
 
 # -----------------------------------------------------------------------------
-# Splits - Vim style (leader: ctrl+w, like vim)
+# Splits - Vim style (leader: alt+w, avoids conflict with vim's ctrl+w)
 # -----------------------------------------------------------------------------
 
 # Create splits
-keybind = ctrl+w>v=new_split:right
-keybind = ctrl+w>s=new_split:down 
+keybind = alt+w>v=new_split:right
+keybind = alt+w>s=new_split:down
 
 # Navigate between splits (vim hjkl)
-keybind = ctrl+w>h=goto_split:left
-keybind = ctrl+w>j=goto_split:down
-keybind = ctrl+w>k=goto_split:up
-keybind = ctrl+w>l=goto_split:right
+keybind = alt+w>h=goto_split:left
+keybind = alt+w>j=goto_split:down
+keybind = alt+w>k=goto_split:up
+keybind = alt+w>l=goto_split:right
 
 # Close current split
-keybind = ctrl+w>q=close_surface
+keybind = alt+w>q=close_surface
 
 # Resize splits (vim-style with arrow alternative)
-#keybind = ctrl+w>shift+h=resize_split:left:20
-#keybind = ctrl+w>shift+j=resize_split:down:20
-#keybind = ctrl+w>shift+k=resize_split:up:20
-#keybind = ctrl+w>shift+l=resize_split:right:20
+#keybind = alt+w>shift+h=resize_split:left:20
+#keybind = alt+w>shift+j=resize_split:down:20
+#keybind = alt+w>shift+k=resize_split:up:20
+#keybind = alt+w>shift+l=resize_split:right:20
 # -----------------------------------------------------------------------------
 # Font
 # -----------------------------------------------------------------------------
@@ -36,8 +36,6 @@ font-size = 13
 # -----------------------------------------------------------------------------
 
 theme = 0x96f
-background-opacity = 1
-background-blur = true
 #window-padding-x = 8
 #window-padding-y = 8
 
